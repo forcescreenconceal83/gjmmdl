@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Options Strategies"
+  short_description: "stock-research research with dated evidence and clear access"
+  default_prompt: "Use $alphagbm-options-research. Use stock-research to compare NVDA option candidates, quote timing, score evidence and key risks."

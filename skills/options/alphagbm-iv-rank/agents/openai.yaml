@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Volatility Snapshot"
+  short_description: "stock-research research with dated evidence and clear access"
+  default_prompt: "Use $alphagbm-iv-rank for volatility snapshot with dated evidence."

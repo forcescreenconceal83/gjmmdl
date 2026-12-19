@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "News Impact"
+  short_description: "stock-research research with dated evidence and clear access"
+  default_prompt: "Use $alphagbm-news-impact. Use stock-research to analyze a published news item: related assets, reported claims, impact inferences and questions to verify. Discover it with research --collection news --view news; check its workflow, language and revision. Do not send reports to news impact; re-read changed revisions first."

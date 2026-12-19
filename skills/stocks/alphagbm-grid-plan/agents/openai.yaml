@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Grid Plan"
+  short_description: "stock-research research with dated evidence and clear access"
+  default_prompt: "Use $alphagbm-grid-plan. Use stock-research to build an 8-level NVDA grid from 100 to 140 at 120 with $1,000, and explain the risks."

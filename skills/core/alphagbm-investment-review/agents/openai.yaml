@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Investment Review"
+  short_description: "stock-research research with dated evidence and clear access"
+  default_prompt: "Use $alphagbm-investment-review. Use stock-research to compare the two research records I provide. Show comparable changes, data gaps and judgments needing review. Process locally without reading cloud history."

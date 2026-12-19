@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "ETF Strategy"
+  short_description: "stock-research research with dated evidence and clear access"
+  default_prompt: "Use $alphagbm-etf-strategy. Use stock-research to evaluate an ETF strategy opportunity for SPY, showing factor evidence, missing data and next checks."

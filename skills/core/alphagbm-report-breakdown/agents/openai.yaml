@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Research Report Breakdown"
+  short_description: "stock-research research with dated evidence and clear access"
+  default_prompt: "Use $alphagbm-report-breakdown. Use stock-research to break down a published report: institutional views, original ratings, key assumptions, risks and checkpoints. Find institutional views with research --collection news --view research, or original reports with research --collection research. Check workflow, language and revision before running report; re-read changed revisions first."

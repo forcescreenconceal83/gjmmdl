@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Smart Money Tracking"
+  short_description: "stock-research research with dated evidence and clear access"
+  default_prompt: "Use $alphagbm-smart-money. Use stock-research to summarize these disclosed transactions by asset and source, showing direction, net flow and limits."

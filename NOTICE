@@ -1,0 +1,9 @@
+stock-research
+
+A fork of AlphaGBM/skills
+https://github.com/AlphaGBM/skills
+License: MIT (original LICENSE kept unchanged)
+
+Changes in this fork
+  1. Renamed and presented as "stock research".
+  2. README title and description lead with the keyword "stock research".

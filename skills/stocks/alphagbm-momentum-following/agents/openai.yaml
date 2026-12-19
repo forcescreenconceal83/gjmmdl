@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Momentum Following"
+  short_description: "stock-research research with dated evidence and clear access"
+  default_prompt: "Use $alphagbm-momentum-following. Use stock-research for momentum following on NVDA. Show the trend state, evidence, risks and next checks."

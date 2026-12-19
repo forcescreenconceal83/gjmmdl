@@ -1,0 +1,2383 @@
+{
+  "asOf": "2026-12-15",
+  "skillsVersion": "v1.8.0",
+  "count": 72,
+  "profiles": [
+    {
+      "ticker": "NVDA",
+      "verdict": "Constructive",
+      "fairValue": 152.8,
+      "upsidePct": 7,
+      "evEbitda": 35.7,
+      "grossMargin": 82,
+      "operatingMargin": 59.5,
+      "roic": 52,
+      "evidence": [
+        "Top-line expansion of +78.4% YoY outpaces Semiconductors median by wide margin, supported by +84.1% EPS growth.",
+        "Strong intermediate momentum (+24.6% 3M, +46.2% 6M) confirms institutional accumulation at RSI 64.2.",
+        "Fortress balance sheet (Debt/Equity 0.41x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Elevated valuation multiple (48.2x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "High market sensitivity (Beta 1.68, ATR14 $4.17) amplifies drawdowns during VIX spikes.",
+        "Implied volatility rank (58%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Bull Put Credit Spread (45 DTE)",
+        "bias": "Bullish · IV Harvest",
+        "legs": [
+          "Sell 1x 140 Put",
+          "Buy 1x 135 Put"
+        ],
+        "netDebitOrCredit": "+$1.55 credit",
+        "maxProfit": "$155 / contract",
+        "maxRisk": "$345 / contract",
+        "breakeven": "$138.45",
+        "ivNote": "IV Rank 58% favors selling elevated put skew below support."
+      }
+    },
+    {
+      "ticker": "MSFT",
+      "verdict": "Cautious",
+      "fairValue": 419.71,
+      "upsidePct": -6,
+      "evEbitda": 25.8,
+      "grossMargin": 69.5,
+      "operatingMargin": 42.5,
+      "roic": 38.3,
+      "evidence": [
+        "Top-line expansion of +16.2% YoY outpaces Technology median by wide margin, supported by +18.5% EPS growth.",
+        "Price sits 4.7% below its 52-week high ($468.35), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.35x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 34.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Technology could cap near-term relative outperformance (Beta 0.91).",
+        "Low implied volatility rank (34%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 430P / Buy 420P",
+          "Sell 470C / Buy 480C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$426.40 – $473.60",
+        "ivNote": "Neutral composite score (52.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "verdict": "Cautious",
+      "fairValue": 224.57,
+      "upsidePct": -6,
+      "evEbitda": 24.1,
+      "grossMargin": 64,
+      "operatingMargin": 38.4,
+      "roic": 32.5,
+      "evidence": [
+        "Revenue cadence at +6.8% YoY with 27.6% free cash flow margin providing durable capital return capacity.",
+        "Price sits 3.2% below its 52-week high ($246.8), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 1.52x Debt/Equity, covered by 27.6% FCF margin and $3610B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 32.6x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Technology could cap near-term relative outperformance (Beta 1.18).",
+        "Low implied volatility rank (31%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 230P / Buy 225P",
+          "Sell 250C / Buy 255C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$228.20 – $251.80",
+        "ivNote": "Neutral composite score (47.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "verdict": "Cautious",
+      "fairValue": 205.3,
+      "upsidePct": -6,
+      "evEbitda": 31.2,
+      "grossMargin": 38.8,
+      "operatingMargin": 19.2,
+      "roic": 18.2,
+      "evidence": [
+        "Revenue cadence at +11.9% YoY with 10.2% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+17.8% 3M, +28.9% 6M) confirms institutional accumulation at RSI 66.1.",
+        "Fortress balance sheet (Debt/Equity 0.58x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Elevated valuation multiple (42.1x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "Sector rotation risk within Consumer Discretionary could cap near-term relative outperformance (Beta 1.15).",
+        "Low implied volatility rank (42%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 210P / Buy 205P",
+          "Sell 230C / Buy 235C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$208.20 – $231.80",
+        "ivNote": "Neutral composite score (40.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "META",
+      "verdict": "Neutral",
+      "fairValue": 612.3,
+      "upsidePct": 0,
+      "evEbitda": 20.3,
+      "grossMargin": 73.2,
+      "operatingMargin": 45.3,
+      "roic": 41.9,
+      "evidence": [
+        "Top-line expansion of +21.6% YoY outpaces Communication Services median by wide margin, supported by +34.8% EPS growth.",
+        "Strong intermediate momentum (+14.5% 3M, +31.2% 6M) confirms institutional accumulation at RSI 62.4.",
+        "Fortress balance sheet (Debt/Equity 0.26x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 27.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Communication Services could cap near-term relative outperformance (Beta 1.24).",
+        "Low implied volatility rank (46%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 590P / Buy 580P",
+          "Sell 630C / Buy 640C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$586.40 – $633.60",
+        "ivNote": "Neutral composite score (60) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "verdict": "Cautious",
+      "fairValue": 179.73,
+      "upsidePct": -6,
+      "evEbitda": 17.1,
+      "grossMargin": 57.1,
+      "operatingMargin": 33.1,
+      "roic": 30.2,
+      "evidence": [
+        "Revenue cadence at +14.8% YoY with 22.8% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+12.1% 3M, +19.6% 6M) confirms institutional accumulation at RSI 59.3.",
+        "Fortress balance sheet (Debt/Equity 0.11x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 23.1x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Communication Services could cap near-term relative outperformance (Beta 1.04).",
+        "Low implied volatility rank (37%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 180P / Buy 175P",
+          "Sell 200C / Buy 205C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$178.20 – $201.80",
+        "ivNote": "Neutral composite score (51.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "AVGO",
+      "verdict": "Constructive",
+      "fairValue": 197.52,
+      "upsidePct": 7,
+      "evEbitda": 28,
+      "grossMargin": 82,
+      "operatingMargin": 53.3,
+      "roic": 52,
+      "evidence": [
+        "Top-line expansion of +44.2% YoY outpaces Semiconductors median by wide margin, supported by +28.4% EPS growth.",
+        "Strong intermediate momentum (+19.4% 3M, +36.8% 6M) confirms institutional accumulation at RSI 63.8.",
+        "Capital structure carries 1.64x Debt/Equity, covered by 41.2% FCF margin and $862B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 37.9x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Semiconductors could cap near-term relative outperformance (Beta 1.22).",
+        "Implied volatility rank (52%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Bull Put Credit Spread (45 DTE)",
+        "bias": "Bullish · IV Harvest",
+        "legs": [
+          "Sell 1x 180 Put",
+          "Buy 1x 170 Put"
+        ],
+        "netDebitOrCredit": "+$3.10 credit",
+        "maxProfit": "$310 / contract",
+        "maxRisk": "$690 / contract",
+        "breakeven": "$176.90",
+        "ivNote": "IV Rank 52% favors selling elevated put skew below support."
+      }
+    },
+    {
+      "ticker": "LLY",
+      "verdict": "Cautious",
+      "fairValue": 765.63,
+      "upsidePct": -6,
+      "evEbitda": 41.7,
+      "grossMargin": 50.7,
+      "operatingMargin": 28.2,
+      "roic": 31.6,
+      "evidence": [
+        "Top-line expansion of +36.1% YoY outpaces Healthcare median by wide margin, supported by +62% EPS growth.",
+        "Price sits 16.2% below its 52-week high ($972.5), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 2.15x Debt/Equity, covered by 18.4% FCF margin and $774B equity scale."
+      ],
+      "risks": [
+        "Elevated valuation multiple (56.4x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.42).",
+        "Low implied volatility rank (49%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 790P / Buy 780P",
+          "Sell 830C / Buy 840C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$786.40 – $833.60",
+        "ivNote": "Neutral composite score (43.2) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "JPM",
+      "verdict": "Cautious",
+      "fairValue": 230.02,
+      "upsidePct": -6,
+      "evEbitda": 10.2,
+      "grossMargin": 59.5,
+      "operatingMargin": 35,
+      "roic": 30.7,
+      "evidence": [
+        "Revenue cadence at +10.4% YoY with 24.5% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+16.2% 3M, +24.8% 6M) confirms institutional accumulation at RSI 63.1.",
+        "Capital structure carries 1.28x Debt/Equity, covered by 24.5% FCF margin and $689B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 13.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Financials could cap near-term relative outperformance (Beta 1.08).",
+        "Low implied volatility rank (29%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 235P / Buy 230P",
+          "Sell 255C / Buy 260C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$233.20 – $256.80",
+        "ivNote": "Neutral composite score (53.7) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "V",
+      "verdict": "Neutral",
+      "fairValue": 314.2,
+      "upsidePct": 0,
+      "evEbitda": 21.8,
+      "grossMargin": 82,
+      "operatingMargin": 64,
+      "roic": 52,
+      "evidence": [
+        "Revenue cadence at +10.8% YoY with 56.4% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+11.4% 3M, +16.3% 6M) confirms institutional accumulation at RSI 60.2.",
+        "Fortress balance sheet (Debt/Equity 0.54x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 29.5x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Financials could cap near-term relative outperformance (Beta 0.92).",
+        "Low implied volatility rank (25%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 305P / Buy 300P",
+          "Sell 325C / Buy 330C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$303.20 – $326.80",
+        "ivNote": "Neutral composite score (58.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "MA",
+      "verdict": "Neutral",
+      "fairValue": 526.8,
+      "upsidePct": 0,
+      "evEbitda": 26,
+      "grossMargin": 82,
+      "operatingMargin": 62.1,
+      "roic": 52,
+      "evidence": [
+        "Revenue cadence at +12.4% YoY with 49.2% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+10.1% 3M, +18.4% 6M) confirms institutional accumulation at RSI 58.7.",
+        "Capital structure carries 2.12x Debt/Equity, covered by 49.2% FCF margin and $486B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 35.2x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Financials could cap near-term relative outperformance (Beta 1.05).",
+        "Low implied volatility rank (26%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 510P / Buy 500P",
+          "Sell 550C / Buy 560C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$506.40 – $553.60",
+        "ivNote": "Neutral composite score (58.5) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "COST",
+      "verdict": "Cautious",
+      "fairValue": 906.35,
+      "upsidePct": -6,
+      "evEbitda": 40.6,
+      "grossMargin": 28.2,
+      "operatingMargin": 11.2,
+      "roic": 10.5,
+      "evidence": [
+        "Revenue cadence at +7.6% YoY with 2.9% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+10.8% 3M, +22.5% 6M) confirms institutional accumulation at RSI 65.4.",
+        "Fortress balance sheet (Debt/Equity 0.31x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Elevated valuation multiple (54.8x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "Sector rotation risk within Consumer Staples could cap near-term relative outperformance (Beta 0.78).",
+        "Low implied volatility rank (28%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 940P / Buy 930P",
+          "Sell 980C / Buy 990C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$936.40 – $983.60",
+        "ivNote": "Neutral composite score (30) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "WMT",
+      "verdict": "Cautious",
+      "fairValue": 87.8,
+      "upsidePct": -6,
+      "evEbitda": 26.3,
+      "grossMargin": 27.8,
+      "operatingMargin": 10.9,
+      "roic": 9.7,
+      "evidence": [
+        "Revenue cadence at +5.4% YoY with 2.6% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+18.6% 3M, +38.4% 6M) confirms institutional accumulation at RSI 68.2.",
+        "Capital structure carries 0.68x Debt/Equity, covered by 2.6% FCF margin and $751B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 35.6x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Consumer Staples could cap near-term relative outperformance (Beta 0.54).",
+        "Low implied volatility rank (30%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 87.5P / Buy 85P",
+          "Sell 97.5C / Buy 100C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$86.60 – $98.40",
+        "ivNote": "Neutral composite score (36.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "HD",
+      "verdict": "Cautious",
+      "fairValue": 393.48,
+      "upsidePct": -6,
+      "evEbitda": 20.6,
+      "grossMargin": 39.8,
+      "operatingMargin": 20,
+      "roic": 16.9,
+      "evidence": [
+        "Revenue cadence at +4.2% YoY with 10.9% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+11.9% 3M, +21.1% 6M) confirms institutional accumulation at RSI 56.4.",
+        "Capital structure carries 8.4x Debt/Equity, covered by 10.9% FCF margin and $416B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 27.9x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Consumer Discretionary could cap near-term relative outperformance (Beta 1.02).",
+        "Low implied volatility rank (33%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 400P / Buy 390P",
+          "Sell 440C / Buy 450C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$396.40 – $443.60",
+        "ivNote": "Neutral composite score (40.7) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "PG",
+      "verdict": "Cautious",
+      "fairValue": 161.49,
+      "upsidePct": -6,
+      "evEbitda": 18.8,
+      "grossMargin": 52.4,
+      "operatingMargin": 29.6,
+      "roic": 24.3,
+      "evidence": [
+        "Revenue cadence at +2.8% YoY with 19.6% free cash flow margin providing durable capital return capacity.",
+        "Price sits 4.8% below its 52-week high ($180.43), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 0.69x Debt/Equity, covered by 19.6% FCF margin and $404B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 25.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Consumer Staples could cap near-term relative outperformance (Beta 0.44).",
+        "Low implied volatility rank (22%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 160P / Buy 155P",
+          "Sell 180C / Buy 185C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$158.20 – $181.80",
+        "ivNote": "Neutral composite score (40.8) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "JNJ",
+      "verdict": "Cautious",
+      "fairValue": 143.16,
+      "upsidePct": -6,
+      "evEbitda": 11.5,
+      "grossMargin": 55.6,
+      "operatingMargin": 32,
+      "roic": 26.7,
+      "evidence": [
+        "Revenue cadence at +4.5% YoY with 21.8% free cash flow margin providing durable capital return capacity.",
+        "Price sits 9.8% below its 52-week high ($168.85), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.47x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 15.6x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.52).",
+        "Low implied volatility rank (24%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 140P / Buy 135P",
+          "Sell 160C / Buy 165C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$138.20 – $161.80",
+        "ivNote": "Neutral composite score (41.6) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "UNH",
+      "verdict": "Cautious",
+      "fairValue": 528.66,
+      "upsidePct": -6,
+      "evEbitda": 15.4,
+      "grossMargin": 34.3,
+      "operatingMargin": 15.8,
+      "roic": 14.6,
+      "evidence": [
+        "Revenue cadence at +8.7% YoY with 7.1% free cash flow margin providing durable capital return capacity.",
+        "Price sits 10.8% below its 52-week high ($630.73), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 0.74x Debt/Equity, covered by 7.1% FCF margin and $518B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 20.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.58).",
+        "Low implied volatility rank (39%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 540P / Buy 530P",
+          "Sell 580C / Buy 590C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$536.40 – $583.60",
+        "ivNote": "Neutral composite score (36.7) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "ORCL",
+      "verdict": "Cautious",
+      "fairValue": 171.93,
+      "upsidePct": -6,
+      "evEbitda": 24.7,
+      "grossMargin": 57.5,
+      "operatingMargin": 33.4,
+      "roic": 29.6,
+      "evidence": [
+        "Revenue cadence at +11.2% YoY with 23.1% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+22.8% 3M, +41.5% 6M) confirms institutional accumulation at RSI 63.4.",
+        "Capital structure carries 4.85x Debt/Equity, covered by 23.1% FCF margin and $507B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 33.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Technology could cap near-term relative outperformance (Beta 1.03).",
+        "Low implied volatility rank (47%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 175P / Buy 170P",
+          "Sell 195C / Buy 200C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$173.20 – $196.80",
+        "ivNote": "Neutral composite score (51.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "NFLX",
+      "verdict": "Cautious",
+      "fairValue": 857.84,
+      "upsidePct": -6,
+      "evEbitda": 33.9,
+      "grossMargin": 53.6,
+      "operatingMargin": 30.4,
+      "roic": 28.3,
+      "evidence": [
+        "Top-line expansion of +15.6% YoY outpaces Communication Services median by wide margin, supported by +44.2% EPS growth.",
+        "Strong intermediate momentum (+26.4% 3M, +42.1% 6M) confirms institutional accumulation at RSI 69.5.",
+        "Capital structure carries 0.68x Debt/Equity, covered by 20.4% FCF margin and $391B equity scale."
+      ],
+      "risks": [
+        "Elevated valuation multiple (45.8x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "Sector rotation risk within Communication Services could cap near-term relative outperformance (Beta 1.26).",
+        "Low implied volatility rank (45%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 890P / Buy 880P",
+          "Sell 930C / Buy 940C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$886.40 – $933.60",
+        "ivNote": "Neutral composite score (47.6) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "CRM",
+      "verdict": "Cautious",
+      "fairValue": 327.31,
+      "upsidePct": -6,
+      "evEbitda": 25.2,
+      "grossMargin": 69.2,
+      "operatingMargin": 42.3,
+      "roic": 36.4,
+      "evidence": [
+        "Revenue cadence at +9.1% YoY with 31.2% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+28.9% 3M, +34.6% 6M) confirms institutional accumulation at RSI 67.4.",
+        "Fortress balance sheet (Debt/Equity 0.21x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 34.1x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Technology could cap near-term relative outperformance (Beta 1.21).",
+        "Low implied volatility rank (41%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 340P / Buy 335P",
+          "Sell 360C / Buy 365C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$338.20 – $361.80",
+        "ivNote": "Neutral composite score (53.2) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "AMD",
+      "verdict": "Cautious",
+      "fairValue": 130.1,
+      "upsidePct": -6,
+      "evEbitda": 28.6,
+      "grossMargin": 41.1,
+      "operatingMargin": 21,
+      "roic": 21,
+      "evidence": [
+        "Top-line expansion of +17.6% YoY outpaces Semiconductors median by wide margin, supported by +29.4% EPS growth.",
+        "Price sits 39.1% below its 52-week high ($227.3), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.04x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 38.6x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.72, ATR14 $4.1) amplifies drawdowns during VIX spikes.",
+        "Implied volatility rank (61%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 132.5P / Buy 130P",
+          "Sell 142.5C / Buy 145C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$131.60 – $143.40",
+        "ivNote": "Neutral composite score (32.5) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "ADBE",
+      "verdict": "Cautious",
+      "fairValue": 483.35,
+      "upsidePct": -6,
+      "evEbitda": 20.4,
+      "grossMargin": 78.8,
+      "operatingMargin": 49.6,
+      "roic": 42.7,
+      "evidence": [
+        "Revenue cadence at +10.9% YoY with 37.8% free cash flow margin providing durable capital return capacity.",
+        "Price sits 19.4% below its 52-week high ($638.25), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.36x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 27.6x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Technology could cap near-term relative outperformance (Beta 1.29).",
+        "Low implied volatility rank (48%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 490P / Buy 480P",
+          "Sell 530C / Buy 540C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$486.40 – $533.60",
+        "ivNote": "Neutral composite score (49.6) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "QCOM",
+      "verdict": "Cautious",
+      "fairValue": 154.91,
+      "upsidePct": -6,
+      "evEbitda": 12,
+      "grossMargin": 65.2,
+      "operatingMargin": 39.2,
+      "roic": 34.9,
+      "evidence": [
+        "Revenue cadence at +13.4% YoY with 28.4% free cash flow margin providing durable capital return capacity.",
+        "Price sits 28.5% below its 52-week high ($230.63), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.59x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 16.2x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Semiconductors could cap near-term relative outperformance (Beta 1.28).",
+        "Low implied volatility rank (44%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 155P / Buy 150P",
+          "Sell 175C / Buy 180C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$153.20 – $176.80",
+        "ivNote": "Neutral composite score (47.6) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "TXN",
+      "verdict": "Cautious",
+      "fairValue": 182.83,
+      "upsidePct": -6,
+      "evEbitda": 26.5,
+      "grossMargin": 45.2,
+      "operatingMargin": 24.1,
+      "roic": 17.8,
+      "evidence": [
+        "Revenue cadence at -5.2% YoY with 14.6% free cash flow margin providing durable capital return capacity.",
+        "Price sits 11.7% below its 52-week high ($220.39), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 0.78x Debt/Equity, covered by 14.6% FCF margin and $177B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 35.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Semiconductors could cap near-term relative outperformance (Beta 1.01).",
+        "Low implied volatility rank (35%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 185P / Buy 180P",
+          "Sell 205C / Buy 210C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$183.20 – $206.80",
+        "ivNote": "Neutral composite score (31.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "AMAT",
+      "verdict": "Cautious",
+      "fairValue": 165.63,
+      "upsidePct": -6,
+      "evEbitda": 15.1,
+      "grossMargin": 62.4,
+      "operatingMargin": 37.2,
+      "roic": 31.4,
+      "evidence": [
+        "Revenue cadence at +6.2% YoY with 26.5% free cash flow margin providing durable capital return capacity.",
+        "Price sits 31.1% below its 52-week high ($255.89), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.33x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 20.4x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.54, ATR14 $4.87) amplifies drawdowns during VIX spikes.",
+        "Implied volatility rank (53%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 165P / Buy 160P",
+          "Sell 185C / Buy 190C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$163.20 – $186.80",
+        "ivNote": "Neutral composite score (40.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "LRCX",
+      "verdict": "Cautious",
+      "fairValue": 72.76,
+      "upsidePct": -6,
+      "evEbitda": 16.9,
+      "grossMargin": 65.9,
+      "operatingMargin": 39.8,
+      "roic": 35.2,
+      "evidence": [
+        "Revenue cadence at +12.6% YoY with 28.9% free cash flow margin providing durable capital return capacity.",
+        "Price sits 31.5% below its 52-week high ($113), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.58x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 22.8x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.58, ATR14 $2.17) amplifies drawdowns during VIX spikes.",
+        "Implied volatility rank (51%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 72.5P / Buy 70P",
+          "Sell 82.5C / Buy 85C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$71.60 – $83.40",
+        "ivNote": "Neutral composite score (44) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "KLAC",
+      "verdict": "Cautious",
+      "fairValue": 628.3,
+      "upsidePct": -6,
+      "evEbitda": 18.4,
+      "grossMargin": 69.5,
+      "operatingMargin": 42.5,
+      "roic": 37.8,
+      "evidence": [
+        "Revenue cadence at +14.1% YoY with 31.4% free cash flow margin providing durable capital return capacity.",
+        "Price sits 25.4% below its 52-week high ($896.32), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 1.82x Debt/Equity, covered by 31.4% FCF margin and $89B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 24.9x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.44, ATR14 $17.74) amplifies drawdowns during VIX spikes.",
+        "Low implied volatility rank (49%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 650P / Buy 640P",
+          "Sell 690C / Buy 700C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$646.40 – $693.60",
+        "ivNote": "Neutral composite score (46.2) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "MU",
+      "verdict": "Neutral",
+      "fairValue": 102.6,
+      "upsidePct": 0,
+      "evEbitda": 11,
+      "grossMargin": 37.6,
+      "operatingMargin": 18.3,
+      "roic": 30.5,
+      "evidence": [
+        "Top-line expansion of +64.2% YoY outpaces Semiconductors median by wide margin, supported by +112% EPS growth.",
+        "Price sits 34.9% below its 52-week high ($157.54), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.31x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 14.8x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.38, ATR14 $2.66) amplifies drawdowns during VIX spikes.",
+        "Implied volatility rank (64%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 97.5P / Buy 95P",
+          "Sell 107.5C / Buy 110C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$96.60 – $108.40",
+        "ivNote": "Neutral composite score (58.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "ANET",
+      "verdict": "Neutral",
+      "fairValue": 106.8,
+      "upsidePct": 0,
+      "evEbitda": 34.2,
+      "grossMargin": 82,
+      "operatingMargin": 56.6,
+      "roic": 50.9,
+      "evidence": [
+        "Top-line expansion of +20.4% YoY outpaces Technology median by wide margin, supported by +27.6% EPS growth.",
+        "Strong intermediate momentum (+21.5% 3M, +39.2% 6M) confirms institutional accumulation at RSI 65.8.",
+        "Fortress balance sheet (Debt/Equity 0x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Elevated valuation multiple (46.2x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "Sector rotation risk within Technology could cap near-term relative outperformance (Beta 1.19).",
+        "Implied volatility rank (54%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 102.5P / Buy 100P",
+          "Sell 112.5C / Buy 115C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$101.60 – $113.40",
+        "ivNote": "Neutral composite score (60.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "PANW",
+      "verdict": "Cautious",
+      "fairValue": 366.04,
+      "upsidePct": -6,
+      "evEbitda": 43.2,
+      "grossMargin": 77.4,
+      "operatingMargin": 48.5,
+      "roic": 42.8,
+      "evidence": [
+        "Revenue cadence at +14.6% YoY with 36.8% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+13.8% 3M, +24.4% 6M) confirms institutional accumulation at RSI 61.9.",
+        "Fortress balance sheet (Debt/Equity 0.24x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Elevated valuation multiple (58.4x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "Sector rotation risk within Technology could cap near-term relative outperformance (Beta 1.14).",
+        "Low implied volatility rank (43%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 380P / Buy 375P",
+          "Sell 400C / Buy 405C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$378.20 – $401.80",
+        "ivNote": "Neutral composite score (49.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "CRWD",
+      "verdict": "Cautious",
+      "fairValue": 337.37,
+      "upsidePct": -6,
+      "evEbitda": 63.8,
+      "grossMargin": 68.4,
+      "operatingMargin": 41.7,
+      "roic": 40.7,
+      "evidence": [
+        "Top-line expansion of +28.8% YoY outpaces Technology median by wide margin, supported by +34.1% EPS growth.",
+        "Strong intermediate momentum (+29.4% 3M, +12.6% 6M) confirms institutional accumulation at RSI 66.8.",
+        "Fortress balance sheet (Debt/Equity 0.29x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Elevated valuation multiple (86.2x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "High market sensitivity (Beta 1.32, ATR14 $9.05) amplifies drawdowns during VIX spikes.",
+        "Implied volatility rank (56%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 350P / Buy 345P",
+          "Sell 370C / Buy 375C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$348.20 – $371.80",
+        "ivNote": "Neutral composite score (50.6) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "NOW",
+      "verdict": "Cautious",
+      "fairValue": 979.95,
+      "upsidePct": -6,
+      "evEbitda": 55.2,
+      "grossMargin": 69.7,
+      "operatingMargin": 42.7,
+      "roic": 40,
+      "evidence": [
+        "Top-line expansion of +22.4% YoY outpaces Technology median by wide margin, supported by +29.8% EPS growth.",
+        "Strong intermediate momentum (+24.1% 3M, +44.8% 6M) confirms institutional accumulation at RSI 68.9.",
+        "Fortress balance sheet (Debt/Equity 0.25x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Elevated valuation multiple (74.6x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "Sector rotation risk within Technology could cap near-term relative outperformance (Beta 1.06).",
+        "Low implied volatility rank (44%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 1020P / Buy 1010P",
+          "Sell 1060C / Buy 1070C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$1016.40 – $1063.60",
+        "ivNote": "Neutral composite score (51) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "verdict": "Neutral",
+      "fairValue": 68.4,
+      "upsidePct": 0,
+      "evEbitda": 105.1,
+      "grossMargin": 73.6,
+      "operatingMargin": 45.6,
+      "roic": 44.3,
+      "evidence": [
+        "Top-line expansion of +30.2% YoY outpaces Technology median by wide margin, supported by +68.5% EPS growth.",
+        "Strong intermediate momentum (+84.6% 3M, +168.4% 6M) confirms institutional accumulation at RSI 73.2.",
+        "Fortress balance sheet (Debt/Equity 0.05x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Elevated valuation multiple (142x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "High market sensitivity (Beta 2.15, ATR14 $2.35) amplifies drawdowns during VIX spikes.",
+        "Implied volatility rank (76%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 62.5P / Buy 60P",
+          "Sell 72.5C / Buy 75C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$61.60 – $73.40",
+        "ivNote": "Neutral composite score (65.2) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "APP",
+      "verdict": "Constructive",
+      "fairValue": 347.54,
+      "upsidePct": 7,
+      "evEbitda": 47.7,
+      "grossMargin": 82,
+      "operatingMargin": 54.3,
+      "roic": 52,
+      "evidence": [
+        "Top-line expansion of +39.4% YoY outpaces Technology median by wide margin, supported by +146% EPS growth.",
+        "Strong intermediate momentum (+118.2% 3M, +245% 6M) confirms institutional accumulation at RSI 71.8.",
+        "Capital structure carries 3.12x Debt/Equity, covered by 42.1% FCF margin and $109B equity scale."
+      ],
+      "risks": [
+        "Elevated valuation multiple (64.5x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "High market sensitivity (Beta 1.94, ATR14 $10.41) amplifies drawdowns during VIX spikes.",
+        "Implied volatility rank (79%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Bull Put Credit Spread (45 DTE)",
+        "bias": "Bullish · IV Harvest",
+        "legs": [
+          "Sell 1x 320 Put",
+          "Buy 1x 310 Put"
+        ],
+        "netDebitOrCredit": "+$3.10 credit",
+        "maxProfit": "$310 / contract",
+        "maxRisk": "$690 / contract",
+        "breakeven": "$316.90",
+        "ivNote": "IV Rank 79% favors selling elevated put skew below support."
+      }
+    },
+    {
+      "ticker": "INTU",
+      "verdict": "Cautious",
+      "fairValue": 603.57,
+      "upsidePct": -6,
+      "evEbitda": 26.8,
+      "grossMargin": 66.6,
+      "operatingMargin": 40.3,
+      "roic": 35.7,
+      "evidence": [
+        "Revenue cadence at +12.8% YoY with 29.4% free cash flow margin providing durable capital return capacity.",
+        "Price sits 10.2% below its 52-week high ($714.78), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.34x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 36.2x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Technology could cap near-term relative outperformance (Beta 1.18).",
+        "Low implied volatility rank (36%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 620P / Buy 610P",
+          "Sell 660C / Buy 670C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$616.40 – $663.60",
+        "ivNote": "Neutral composite score (47.4) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "ISRG",
+      "verdict": "Cautious",
+      "fairValue": 511.64,
+      "upsidePct": -6,
+      "evEbitda": 53.6,
+      "grossMargin": 54.2,
+      "operatingMargin": 30.9,
+      "roic": 29,
+      "evidence": [
+        "Top-line expansion of +17.2% YoY outpaces Healthcare median by wide margin, supported by +23.6% EPS growth.",
+        "Strong intermediate momentum (+14.9% 3M, +31.8% 6M) confirms institutional accumulation at RSI 64.5.",
+        "Fortress balance sheet (Debt/Equity 0x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Elevated valuation multiple (72.4x P/E) leaves minimal buffer if quarterly guidance decelerates.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 1.25).",
+        "Low implied volatility rank (38%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 520P / Buy 510P",
+          "Sell 560C / Buy 570C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$516.40 – $563.60",
+        "ivNote": "Neutral composite score (41.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "TMO",
+      "verdict": "Cautious",
+      "fairValue": 504.59,
+      "upsidePct": -6,
+      "evEbitda": 18.2,
+      "grossMargin": 47.8,
+      "operatingMargin": 26,
+      "roic": 21.1,
+      "evidence": [
+        "Revenue cadence at +1.4% YoY with 16.4% free cash flow margin providing durable capital return capacity.",
+        "Price sits 14.5% below its 52-week high ($627.88), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 0.72x Debt/Equity, covered by 16.4% FCF margin and $205B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 24.6x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.84).",
+        "Low implied volatility rank (34%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 520P / Buy 510P",
+          "Sell 560C / Buy 570C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$516.40 – $563.60",
+        "ivNote": "Neutral composite score (33.6) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "ABT",
+      "verdict": "Cautious",
+      "fairValue": 109.42,
+      "upsidePct": -6,
+      "evEbitda": 18.4,
+      "grossMargin": 47.1,
+      "operatingMargin": 25.5,
+      "roic": 21.5,
+      "evidence": [
+        "Revenue cadence at +4.9% YoY with 15.9% free cash flow margin providing durable capital return capacity.",
+        "Price sits 4.3% below its 52-week high ($121.64), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.38x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 24.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.72).",
+        "Low implied volatility rank (27%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 112.5P / Buy 110P",
+          "Sell 122.5C / Buy 125C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$111.60 – $123.40",
+        "ivNote": "Neutral composite score (41.5) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "DHR",
+      "verdict": "Cautious",
+      "fairValue": 224.57,
+      "upsidePct": -6,
+      "evEbitda": 22.8,
+      "grossMargin": 54.7,
+      "operatingMargin": 31.3,
+      "roic": 25.6,
+      "evidence": [
+        "Revenue cadence at +2.2% YoY with 21.2% free cash flow margin providing durable capital return capacity.",
+        "Price sits 15.2% below its 52-week high ($281.7), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.35x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 30.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.89).",
+        "Low implied volatility rank (36%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 230P / Buy 225P",
+          "Sell 250C / Buy 255C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$228.20 – $251.80",
+        "ivNote": "Neutral composite score (33.5) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "SYK",
+      "verdict": "Cautious",
+      "fairValue": 361.15,
+      "upsidePct": -6,
+      "evEbitda": 23.3,
+      "grossMargin": 47.5,
+      "operatingMargin": 25.8,
+      "roic": 23.2,
+      "evidence": [
+        "Revenue cadence at +10.6% YoY with 16.2% free cash flow margin providing durable capital return capacity.",
+        "Price sits 3.2% below its 52-week high ($396.8), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 0.68x Debt/Equity, covered by 16.2% FCF margin and $146B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 31.5x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.91).",
+        "Low implied volatility rank (28%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 375P / Buy 370P",
+          "Sell 395C / Buy 400C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$373.20 – $396.80",
+        "ivNote": "Neutral composite score (43.8) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "BSX",
+      "verdict": "Cautious",
+      "fairValue": 86.1,
+      "upsidePct": -6,
+      "evEbitda": 27.2,
+      "grossMargin": 45.5,
+      "operatingMargin": 24.3,
+      "roic": 23.9,
+      "evidence": [
+        "Top-line expansion of +18.4% YoY outpaces Healthcare median by wide margin, supported by +22.8% EPS growth.",
+        "Strong intermediate momentum (+12.6% 3M, +24.8% 6M) confirms institutional accumulation at RSI 63.2.",
+        "Fortress balance sheet (Debt/Equity 0.46x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 36.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.79).",
+        "Low implied volatility rank (31%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 87.5P / Buy 85P",
+          "Sell 97.5C / Buy 100C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$86.60 – $98.40",
+        "ivNote": "Neutral composite score (45.7) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "VRTX",
+      "verdict": "Cautious",
+      "fairValue": 435.03,
+      "upsidePct": -6,
+      "evEbitda": 19.5,
+      "grossMargin": 74,
+      "operatingMargin": 46,
+      "roic": 40,
+      "evidence": [
+        "Revenue cadence at +11.8% YoY with 34.5% free cash flow margin providing durable capital return capacity.",
+        "Price sits 11% below its 52-week high ($519.88), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.09x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 26.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.48).",
+        "Low implied volatility rank (37%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 440P / Buy 430P",
+          "Sell 480C / Buy 490C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$436.40 – $483.60",
+        "ivNote": "Neutral composite score (49.8) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "REGN",
+      "verdict": "Cautious",
+      "fairValue": 712.9,
+      "upsidePct": -6,
+      "evEbitda": 13.2,
+      "grossMargin": 65.2,
+      "operatingMargin": 39.2,
+      "roic": 34,
+      "evidence": [
+        "Revenue cadence at +9.6% YoY with 28.4% free cash flow margin providing durable capital return capacity.",
+        "Price sits 37.4% below its 52-week high ($1211.2), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.1x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 17.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.36).",
+        "Implied volatility rank (57%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 740P / Buy 730P",
+          "Sell 780C / Buy 790C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$736.40 – $783.60",
+        "ivNote": "Neutral composite score (37.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "GILD",
+      "verdict": "Neutral",
+      "fairValue": 92.8,
+      "upsidePct": 0,
+      "evEbitda": 9.9,
+      "grossMargin": 70.1,
+      "operatingMargin": 43,
+      "roic": 36.2,
+      "evidence": [
+        "Revenue cadence at +6.2% YoY with 31.8% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+16.8% 3M, +39.4% 6M) confirms institutional accumulation at RSI 64.9.",
+        "Capital structure carries 1.32x Debt/Equity, covered by 31.8% FCF margin and $116B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 13.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Healthcare could cap near-term relative outperformance (Beta 0.34).",
+        "Low implied volatility rank (32%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 87.5P / Buy 85P",
+          "Sell 97.5C / Buy 100C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$86.60 – $98.40",
+        "ivNote": "Neutral composite score (57) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "GS",
+      "verdict": "Cautious",
+      "fairValue": 553.1,
+      "upsidePct": -6,
+      "evEbitda": 12,
+      "grossMargin": 54.5,
+      "operatingMargin": 31.1,
+      "roic": 29.1,
+      "evidence": [
+        "Top-line expansion of +16.8% YoY outpaces Financials median by wide margin, supported by +38.4% EPS growth.",
+        "Strong intermediate momentum (+22.4% 3M, +31.6% 6M) confirms institutional accumulation at RSI 64.1.",
+        "Capital structure carries 2.45x Debt/Equity, covered by 21% FCF margin and $186B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 16.2x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.32, ATR14 $14.84) amplifies drawdowns during VIX spikes.",
+        "Low implied volatility rank (35%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 570P / Buy 560P",
+          "Sell 610C / Buy 620C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$566.40 – $613.60",
+        "ivNote": "Neutral composite score (55.4) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "MS",
+      "verdict": "Cautious",
+      "fairValue": 123.7,
+      "upsidePct": -6,
+      "evEbitda": 13.2,
+      "grossMargin": 52.1,
+      "operatingMargin": 29.3,
+      "roic": 26.8,
+      "evidence": [
+        "Revenue cadence at +13.2% YoY with 19.4% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+26.8% 3M, +34.2% 6M) confirms institutional accumulation at RSI 66.2.",
+        "Capital structure carries 2.86x Debt/Equity, covered by 19.4% FCF margin and $212B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 17.8x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.36, ATR14 $3.38) amplifies drawdowns during VIX spikes.",
+        "Low implied volatility rank (34%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 127.5P / Buy 125P",
+          "Sell 137.5C / Buy 140C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$126.60 – $138.40",
+        "ivNote": "Neutral composite score (53.2) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "BLK",
+      "verdict": "Cautious",
+      "fairValue": 972.71,
+      "upsidePct": -6,
+      "evEbitda": 18.1,
+      "grossMargin": 60.8,
+      "operatingMargin": 35.9,
+      "roic": 32.6,
+      "evidence": [
+        "Revenue cadence at +14.8% YoY with 25.4% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+17.6% 3M, +32.4% 6M) confirms institutional accumulation at RSI 63.7.",
+        "Fortress balance sheet (Debt/Equity 0.28x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 24.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Financials could cap near-term relative outperformance (Beta 1.28).",
+        "Low implied volatility rank (31%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 1010P / Buy 1000P",
+          "Sell 1050C / Buy 1060C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$1006.40 – $1053.60",
+        "ivNote": "Neutral composite score (54.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "SCHW",
+      "verdict": "Cautious",
+      "fairValue": 76.33,
+      "upsidePct": -6,
+      "evEbitda": 18.6,
+      "grossMargin": 64.9,
+      "operatingMargin": 39,
+      "roic": 33.5,
+      "evidence": [
+        "Revenue cadence at +8.4% YoY with 28.2% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+24.2% 3M, +10.6% 6M) confirms institutional accumulation at RSI 65.1.",
+        "Capital structure carries 0.62x Debt/Equity, covered by 28.2% FCF margin and $149B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 25.1x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Financials could cap near-term relative outperformance (Beta 1.04).",
+        "Low implied volatility rank (38%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 75P / Buy 72.5P",
+          "Sell 85C / Buy 87.5C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$74.10 – $85.90",
+        "ivNote": "Neutral composite score (50.8) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "AXP",
+      "verdict": "Cautious",
+      "fairValue": 283.32,
+      "upsidePct": -6,
+      "evEbitda": 16.4,
+      "grossMargin": 56.8,
+      "operatingMargin": 32.9,
+      "roic": 28.6,
+      "evidence": [
+        "Revenue cadence at +9.2% YoY with 22.6% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+19.4% 3M, +28.9% 6M) confirms institutional accumulation at RSI 64.8.",
+        "Capital structure carries 1.74x Debt/Equity, covered by 22.6% FCF margin and $212B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 22.1x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Financials could cap near-term relative outperformance (Beta 1.18).",
+        "Low implied volatility rank (30%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 290P / Buy 285P",
+          "Sell 310C / Buy 315C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$288.20 – $311.80",
+        "ivNote": "Neutral composite score (50.7) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "BAC",
+      "verdict": "Cautious",
+      "fairValue": 43.99,
+      "upsidePct": -6,
+      "evEbitda": 10.8,
+      "grossMargin": 50.8,
+      "operatingMargin": 28.4,
+      "roic": 23.7,
+      "evidence": [
+        "Revenue cadence at +4.1% YoY with 18.5% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+18.2% 3M, +20.4% 6M) confirms institutional accumulation at RSI 62.6.",
+        "Capital structure carries 1.12x Debt/Equity, covered by 18.5% FCF margin and $359B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 14.6x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.34, ATR14 $1.19) amplifies drawdowns during VIX spikes.",
+        "Low implied volatility rank (32%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 42.5P / Buy 40P",
+          "Sell 52.5C / Buy 55C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$41.60 – $53.40",
+        "ivNote": "Neutral composite score (47.9) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "C",
+      "verdict": "Cautious",
+      "fairValue": 66.65,
+      "upsidePct": -6,
+      "evEbitda": 8.7,
+      "grossMargin": 44.3,
+      "operatingMargin": 23.4,
+      "roic": 19.5,
+      "evidence": [
+        "Revenue cadence at +3.8% YoY with 14% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+16.4% 3M, +14.8% 6M) confirms institutional accumulation at RSI 61.2.",
+        "Capital structure carries 1.48x Debt/Equity, covered by 14% FCF margin and $134B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 11.8x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.42, ATR14 $1.87) amplifies drawdowns during VIX spikes.",
+        "Low implied volatility rank (36%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 65P / Buy 62.5P",
+          "Sell 75C / Buy 77.5C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$64.10 – $75.90",
+        "ivNote": "Neutral composite score (45.7) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "WFC",
+      "verdict": "Cautious",
+      "fairValue": 70.12,
+      "upsidePct": -6,
+      "evEbitda": 10.5,
+      "grossMargin": 52.7,
+      "operatingMargin": 29.8,
+      "roic": 24.4,
+      "evidence": [
+        "Revenue cadence at +2.4% YoY with 19.8% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+27.6% 3M, +25.2% 6M) confirms institutional accumulation at RSI 65.9.",
+        "Capital structure carries 1.05x Debt/Equity, covered by 19.8% FCF margin and $249B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 14.2x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Financials could cap near-term relative outperformance (Beta 1.16).",
+        "Low implied volatility rank (33%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 70P / Buy 67.5P",
+          "Sell 80C / Buy 82.5C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$69.10 – $80.90",
+        "ivNote": "Neutral composite score (49.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "CAT",
+      "verdict": "Cautious",
+      "fairValue": 372.43,
+      "upsidePct": -6,
+      "evEbitda": 13.6,
+      "grossMargin": 45.6,
+      "operatingMargin": 24.4,
+      "roic": 19.9,
+      "evidence": [
+        "Revenue cadence at +1.8% YoY with 14.9% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+13.2% 3M, +16.4% 6M) confirms institutional accumulation at RSI 57.6.",
+        "Capital structure carries 1.98x Debt/Equity, covered by 14.9% FCF margin and $192B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 18.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Industrials could cap near-term relative outperformance (Beta 1.14).",
+        "Low implied volatility rank (35%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 385P / Buy 380P",
+          "Sell 405C / Buy 410C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$383.20 – $406.80",
+        "ivNote": "Neutral composite score (44.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "DE",
+      "verdict": "Cautious",
+      "fairValue": 425.44,
+      "upsidePct": -6,
+      "evEbitda": 14,
+      "grossMargin": 42,
+      "operatingMargin": 21.6,
+      "roic": 14.8,
+      "evidence": [
+        "Revenue cadence at -9.4% YoY with 12.4% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+16.4% 3M, +18.8% 6M) confirms institutional accumulation at RSI 63.4.",
+        "Capital structure carries 2.74x Debt/Equity, covered by 12.4% FCF margin and $124B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 18.9x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Industrials could cap near-term relative outperformance (Beta 1.02).",
+        "Low implied volatility rank (37%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 430P / Buy 420P",
+          "Sell 470C / Buy 480C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$426.40 – $473.60",
+        "ivNote": "Neutral composite score (37.8) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "GE",
+      "verdict": "Cautious",
+      "fairValue": 167.7,
+      "upsidePct": -6,
+      "evEbitda": 29,
+      "grossMargin": 46.9,
+      "operatingMargin": 25.4,
+      "roic": 23.1,
+      "evidence": [
+        "Revenue cadence at +11.4% YoY with 15.8% free cash flow margin providing durable capital return capacity.",
+        "Price sits 8.4% below its 52-week high ($194.8), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 0.96x Debt/Equity, covered by 15.8% FCF margin and $193B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 39.2x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Industrials could cap near-term relative outperformance (Beta 1.24).",
+        "Low implied volatility rank (40%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 170P / Buy 165P",
+          "Sell 190C / Buy 195C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$168.20 – $191.80",
+        "ivNote": "Neutral composite score (41.5) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "HON",
+      "verdict": "Cautious",
+      "fairValue": 216.01,
+      "upsidePct": -6,
+      "evEbitda": 17.1,
+      "grossMargin": 43.7,
+      "operatingMargin": 23,
+      "roic": 19.5,
+      "evidence": [
+        "Revenue cadence at +5.2% YoY with 13.6% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+12.4% 3M, +11.8% 6M) confirms institutional accumulation at RSI 59.6.",
+        "Capital structure carries 1.38x Debt/Equity, covered by 13.6% FCF margin and $149B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 23.1x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Industrials could cap near-term relative outperformance (Beta 1.01).",
+        "Low implied volatility rank (28%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 220P / Buy 215P",
+          "Sell 240C / Buy 245C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$218.20 – $241.80",
+        "ivNote": "Neutral composite score (42.7) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "RTX",
+      "verdict": "Cautious",
+      "fairValue": 112.42,
+      "upsidePct": -6,
+      "evEbitda": 16.1,
+      "grossMargin": 36.2,
+      "operatingMargin": 17.2,
+      "roic": 15.5,
+      "evidence": [
+        "Revenue cadence at +7.8% YoY with 8.4% free cash flow margin providing durable capital return capacity.",
+        "Price sits 7.1% below its 52-week high ($128.7), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 0.69x Debt/Equity, covered by 8.4% FCF margin and $159B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 21.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Industrials could cap near-term relative outperformance (Beta 0.68).",
+        "Low implied volatility rank (29%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 115P / Buy 112.5P",
+          "Sell 125C / Buy 127.5C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$114.10 – $125.90",
+        "ivNote": "Neutral composite score (39.4) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "LMT",
+      "verdict": "Cautious",
+      "fairValue": 487.3,
+      "upsidePct": -6,
+      "evEbitda": 13.8,
+      "grossMargin": 37.3,
+      "operatingMargin": 18.1,
+      "roic": 15.5,
+      "evidence": [
+        "Revenue cadence at +4.8% YoY with 9.2% free cash flow margin providing durable capital return capacity.",
+        "Price sits 16.2% below its 52-week high ($618.95), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 2.72x Debt/Equity, covered by 9.2% FCF margin and $123B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 18.6x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Industrials could cap near-term relative outperformance (Beta 0.46).",
+        "Low implied volatility rank (33%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 500P / Buy 490P",
+          "Sell 540C / Buy 550C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$496.40 – $543.60",
+        "ivNote": "Neutral composite score (35.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "ETN",
+      "verdict": "Cautious",
+      "fairValue": 341.03,
+      "upsidePct": -6,
+      "evEbitda": 25.3,
+      "grossMargin": 44.2,
+      "operatingMargin": 23.3,
+      "roic": 20.9,
+      "evidence": [
+        "Revenue cadence at +9.4% YoY with 13.9% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+18.2% 3M, +14.6% 6M) confirms institutional accumulation at RSI 61.4.",
+        "Fortress balance sheet (Debt/Equity 0.48x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 34.2x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Industrials could cap near-term relative outperformance (Beta 1.12).",
+        "Low implied volatility rank (41%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 355P / Buy 350P",
+          "Sell 375C / Buy 380C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$353.20 – $376.80",
+        "ivNote": "Neutral composite score (42.4) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "URI",
+      "verdict": "Cautious",
+      "fairValue": 767.42,
+      "upsidePct": -6,
+      "evEbitda": 14.2,
+      "grossMargin": 46,
+      "operatingMargin": 24.7,
+      "roic": 21.6,
+      "evidence": [
+        "Revenue cadence at +7.6% YoY with 15.2% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+14.2% 3M, +22.4% 6M) confirms institutional accumulation at RSI 58.9.",
+        "Capital structure carries 1.62x Debt/Equity, covered by 15.2% FCF margin and $54B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 19.2x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.64, ATR14 $23.46) amplifies drawdowns during VIX spikes.",
+        "Low implied volatility rank (44%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 800P / Buy 790P",
+          "Sell 840C / Buy 850C"
+        ],
+        "netDebitOrCredit": "+$3.60 credit",
+        "maxProfit": "$360 / contract",
+        "maxRisk": "$640 / contract",
+        "breakeven": "$796.40 – $843.60",
+        "ivNote": "Neutral composite score (47.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "XOM",
+      "verdict": "Cautious",
+      "fairValue": 110.73,
+      "upsidePct": -6,
+      "evEbitda": 10.4,
+      "grossMargin": 39.4,
+      "operatingMargin": 19.7,
+      "roic": 16.3,
+      "evidence": [
+        "Revenue cadence at +3.2% YoY with 10.6% free cash flow margin providing durable capital return capacity.",
+        "Price sits 6.8% below its 52-week high ($126.34), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.16x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 14.1x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Energy could cap near-term relative outperformance (Beta 0.88).",
+        "Low implied volatility rank (30%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 112.5P / Buy 110P",
+          "Sell 122.5C / Buy 125C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$111.60 – $123.40",
+        "ivNote": "Neutral composite score (39) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "CVX",
+      "verdict": "Cautious",
+      "fairValue": 148.9,
+      "upsidePct": -6,
+      "evEbitda": 11.2,
+      "grossMargin": 38.2,
+      "operatingMargin": 18.8,
+      "roic": 14.4,
+      "evidence": [
+        "Revenue cadence at -1.8% YoY with 9.8% free cash flow margin providing durable capital return capacity.",
+        "Price sits 5.2% below its 52-week high ($167.11), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.14x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 15.2x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Energy could cap near-term relative outperformance (Beta 0.94).",
+        "Low implied volatility rank (29%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 150P / Buy 145P",
+          "Sell 170C / Buy 175C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$148.20 – $171.80",
+        "ivNote": "Neutral composite score (38) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "COP",
+      "verdict": "Cautious",
+      "fairValue": 102.08,
+      "upsidePct": -6,
+      "evEbitda": 9.9,
+      "grossMargin": 47.8,
+      "operatingMargin": 26,
+      "roic": 21.9,
+      "evidence": [
+        "Revenue cadence at +4.4% YoY with 16.4% free cash flow margin providing durable capital return capacity.",
+        "Price sits 19.7% below its 52-week high ($135.18), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.36x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 13.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Energy could cap near-term relative outperformance (Beta 1.06).",
+        "Low implied volatility rank (36%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 102.5P / Buy 100P",
+          "Sell 112.5C / Buy 115C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$101.60 – $113.40",
+        "ivNote": "Neutral composite score (39.7) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "SLB",
+      "verdict": "Cautious",
+      "fairValue": 40.33,
+      "upsidePct": -6,
+      "evEbitda": 9.7,
+      "grossMargin": 40.2,
+      "operatingMargin": 20.3,
+      "roic": 18.5,
+      "evidence": [
+        "Revenue cadence at +9.8% YoY with 11.2% free cash flow margin providing durable capital return capacity.",
+        "Price sits 23% below its 52-week high ($55.69), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 0.62x Debt/Equity, covered by 11.2% FCF margin and $61B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 13.1x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.38, ATR14 $1.11) amplifies drawdowns during VIX spikes.",
+        "Low implied volatility rank (42%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 37.5P / Buy 35P",
+          "Sell 47.5C / Buy 50C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$36.60 – $48.40",
+        "ivNote": "Neutral composite score (38.2) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "EOG",
+      "verdict": "Cautious",
+      "fairValue": 123.52,
+      "upsidePct": -6,
+      "evEbitda": 8.1,
+      "grossMargin": 57.1,
+      "operatingMargin": 33.1,
+      "roic": 27.2,
+      "evidence": [
+        "Revenue cadence at +2.6% YoY with 22.8% free cash flow margin providing durable capital return capacity.",
+        "Price sits 5.9% below its 52-week high ($139.67), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.13x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 10.9x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Energy could cap near-term relative outperformance (Beta 1.12).",
+        "Low implied volatility rank (34%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 127.5P / Buy 125P",
+          "Sell 137.5C / Buy 140C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$126.60 – $138.40",
+        "ivNote": "Neutral composite score (47) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "NEE",
+      "verdict": "Cautious",
+      "fairValue": 72.19,
+      "upsidePct": -6,
+      "evEbitda": 16.6,
+      "grossMargin": 44.6,
+      "operatingMargin": 23.6,
+      "roic": 20.6,
+      "evidence": [
+        "Revenue cadence at +7.2% YoY with 14.2% free cash flow margin providing durable capital return capacity.",
+        "Price sits 10.8% below its 52-week high ($86.1), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 1.48x Debt/Equity, covered by 14.2% FCF margin and $158B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 22.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Utilities could cap near-term relative outperformance (Beta 0.62).",
+        "Low implied volatility rank (31%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 72.5P / Buy 70P",
+          "Sell 82.5C / Buy 85C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$71.60 – $83.40",
+        "ivNote": "Neutral composite score (38) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "VST",
+      "verdict": "Neutral",
+      "fairValue": 152.6,
+      "upsidePct": 0,
+      "evEbitda": 18.4,
+      "grossMargin": 51.4,
+      "operatingMargin": 28.8,
+      "roic": 29.2,
+      "evidence": [
+        "Top-line expansion of +24.6% YoY outpaces Utilities median by wide margin, supported by +48.6% EPS growth.",
+        "Strong intermediate momentum (+64.2% 3M, +72.8% 6M) confirms institutional accumulation at RSI 66.4.",
+        "Capital structure carries 3.42x Debt/Equity, covered by 18.9% FCF margin and $52B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 24.8x P/E depends on sustained margin execution across the next two prints.",
+        "High market sensitivity (Beta 1.34, ATR14 $3.88) amplifies drawdowns during VIX spikes.",
+        "Implied volatility rank (72%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 145P / Buy 140P",
+          "Sell 165C / Buy 170C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$143.20 – $166.80",
+        "ivNote": "Neutral composite score (65.5) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "CEG",
+      "verdict": "Cautious",
+      "fairValue": 239.51,
+      "upsidePct": -6,
+      "evEbitda": 21.8,
+      "grossMargin": 42.3,
+      "operatingMargin": 21.9,
+      "roic": 20.9,
+      "evidence": [
+        "Revenue cadence at +14.2% YoY with 12.6% free cash flow margin providing durable capital return capacity.",
+        "Strong intermediate momentum (+32.8% 3M, +24.6% 6M) confirms institutional accumulation at RSI 60.8.",
+        "Capital structure carries 0.74x Debt/Equity, covered by 12.6% FCF margin and $80B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 29.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Utilities could cap near-term relative outperformance (Beta 1.18).",
+        "Implied volatility rank (66%) is elevated, making naked long option premium expensive."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 245P / Buy 240P",
+          "Sell 265C / Buy 270C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$243.20 – $266.80",
+        "ivNote": "Neutral composite score (48.3) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "TJX",
+      "verdict": "Cautious",
+      "fairValue": 116.75,
+      "upsidePct": -6,
+      "evEbitda": 21.9,
+      "grossMargin": 36.9,
+      "operatingMargin": 17.8,
+      "roic": 15.6,
+      "evidence": [
+        "Revenue cadence at +6.4% YoY with 8.9% free cash flow margin providing durable capital return capacity.",
+        "Price sits 2.7% below its 52-week high ($127.6), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Fortress balance sheet (Debt/Equity 0.39x) insulates margins from higher-for-longer financing costs."
+      ],
+      "risks": [
+        "Multiple expansion at 29.6x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Consumer Discretionary could cap near-term relative outperformance (Beta 0.88).",
+        "Low implied volatility rank (26%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 120P / Buy 117.5P",
+          "Sell 130C / Buy 132.5C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$119.10 – $130.90",
+        "ivNote": "Neutral composite score (39.1) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "NKE",
+      "verdict": "Cautious",
+      "fairValue": 73.7,
+      "upsidePct": -6,
+      "evEbitda": 17.3,
+      "grossMargin": 40.5,
+      "operatingMargin": 20.5,
+      "roic": 14.3,
+      "evidence": [
+        "Revenue cadence at -7.8% YoY with 11.4% free cash flow margin providing durable capital return capacity.",
+        "Price sits 27.7% below its 52-week high ($108.5), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 0.64x Debt/Equity, covered by 11.4% FCF margin and $117B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 23.4x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Consumer Discretionary could cap near-term relative outperformance (Beta 1.06).",
+        "Low implied volatility rank (47%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 72.5P / Buy 70P",
+          "Sell 82.5C / Buy 85C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$71.60 – $83.40",
+        "ivNote": "Neutral composite score (28) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "SBUX",
+      "verdict": "Cautious",
+      "fairValue": 93.62,
+      "upsidePct": -6,
+      "evEbitda": 21.3,
+      "grossMargin": 37.9,
+      "operatingMargin": 18.6,
+      "roic": 14.3,
+      "evidence": [
+        "Revenue cadence at -1.2% YoY with 9.6% free cash flow margin providing durable capital return capacity.",
+        "Price sits 3.6% below its 52-week high ($103.32), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 1.92x Debt/Equity, covered by 9.6% FCF margin and $113B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 28.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Consumer Discretionary could cap near-term relative outperformance (Beta 0.96).",
+        "Low implied volatility rank (43%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 95P / Buy 92.5P",
+          "Sell 105C / Buy 107.5C"
+        ],
+        "netDebitOrCredit": "+$0.90 credit",
+        "maxProfit": "$90 / contract",
+        "maxRisk": "$160 / contract",
+        "breakeven": "$94.10 – $105.90",
+        "ivNote": "Neutral composite score (37.5) suits range-bound theta capture."
+      }
+    },
+    {
+      "ticker": "MCD",
+      "verdict": "Cautious",
+      "fairValue": 278.62,
+      "upsidePct": -6,
+      "evEbitda": 18.4,
+      "grossMargin": 62.9,
+      "operatingMargin": 37.5,
+      "roic": 30.7,
+      "evidence": [
+        "Revenue cadence at +2.4% YoY with 26.8% free cash flow margin providing durable capital return capacity.",
+        "Price sits 6.8% below its 52-week high ($317.9), offering asymmetric mean-reversion entry if earnings revisions stabilize.",
+        "Capital structure carries 4.1x Debt/Equity, covered by 26.8% FCF margin and $212B equity scale."
+      ],
+      "risks": [
+        "Multiple expansion at 24.8x P/E depends on sustained margin execution across the next two prints.",
+        "Sector rotation risk within Consumer Discretionary could cap near-term relative outperformance (Beta 0.68).",
+        "Low implied volatility rank (24%) compresses credit-spread yield unless paired with directional bias."
+      ],
+      "options": {
+        "name": "Defined-Risk Iron Condor (35 DTE)",
+        "bias": "Neutral · Range Bound",
+        "legs": [
+          "Sell 285P / Buy 280P",
+          "Sell 305C / Buy 310C"
+        ],
+        "netDebitOrCredit": "+$1.80 credit",
+        "maxProfit": "$180 / contract",
+        "maxRisk": "$320 / contract",
+        "breakeven": "$283.20 – $306.80",
+        "ivNote": "Neutral composite score (45.9) suits range-bound theta capture."
+      }
+    }
+  ]
+}
